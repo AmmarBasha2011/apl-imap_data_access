@@ -1,0 +1,20 @@
+{
+  "name": "imap_data_access",
+  "package": "imap-data-access",
+  "version": "1.0.0",
+  "title": "مكتبة imap_data_access للغة APL",
+  "description": "مكتبة imap_data_access للغة APL. كلمات عربية للغة APL تلف حزمة imap_data_access.",
+  "entry": "imap_data_access_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "imap-data-access"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "imap_data_access"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-imap_data_access"
+}
